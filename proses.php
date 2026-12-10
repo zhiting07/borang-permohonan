@@ -52,13 +52,13 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     // Save data in Session
     $_SESSION['form_data'] = $_POST;
 
-    // Save data in Cookies for 30 days
-    setcookie("nama", $nama, time() + (86400 * 30), "/");
-    setcookie("ic", $ic, time() + (86400 * 30), "/");
-    setcookie("email", $email, time() + (86400 * 30), "/");
-    setcookie("tarikh", $tarikh, time() + (86400 * 30), "/");
-    setcookie("masa", $masa, time() + (86400 * 30), "/");
-    setcookie("sebab", $sebab, time() + (86400 * 30), "/");
+    // Save data in Cookies for 5 minutes
+    setcookie("nama", $nama, time() + (5 * 60), "/");
+    setcookie("ic", $ic, time() + (5 * 60), "/");
+    setcookie("email", $email, time() + (5 * 60), "/");
+    setcookie("tarikh", $tarikh, time() + (5 * 60), "/");
+    setcookie("masa", $masa, time() + (5 * 60), "/");
+    setcookie("sebab", $sebab, time() + (5 * 60), "/");
 
     // Connect to MySQL
     $conn = new mysqli("localhost", "root", "", "borang_permohonan");
